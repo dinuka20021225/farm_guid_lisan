@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1051988048231",
+    "project_id": "farm-guide-9be73",
+    "storage_bucket": "farm-guide-9be73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051988048231:android:bb95f166d84f3610b217c2",
+        "android_client_info": {
+          "package_name": "com.example.farm_guide"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1051988048231-3g2ot7lfekk56rpi240fodnu22kv1v1a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaec9sKw3c32wkgA8MCtqDyspOaQFS53Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1051988048231-3g2ot7lfekk56rpi240fodnu22kv1v1a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
